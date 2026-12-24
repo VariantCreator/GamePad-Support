@@ -1,14 +1,19 @@
-# GamePad Support v1.0 Beta
+# GamePad Support v1.0.1 Hotfix
 
 Play ICARUS on Steam PC with Xbox or PlayStation button prompts. Set your own controller shortcuts, adjust stick sensitivity and switch back to keyboard and mouse when you need them.
 
-[Download v1.0 Beta with README](https://github.com/VariantCreator/GamePad-Support/releases/download/v1.0/GamePad-Support-1.0-Beta.zip) · [Download just the PAK](https://github.com/VariantCreator/GamePad-Support/releases/download/v1.0/IcarusPadSupport_P.pak)
+[Download v1.0.1 Hotfix with README](https://github.com/VariantCreator/GamePad-Support/releases/download/v1.0.1/GamePad-Support-1.0.1-Hotfix.zip) · [Download just the PAK](https://github.com/VariantCreator/GamePad-Support/releases/download/v1.0.1/IcarusPadSupport_P.pak)
 
 Choose one download. If you use the ZIP, extract it first. Both contain the same controller PAK for ICARUS 3.1.1.161784.
 
+## 🛠️ What's new
+
+- Rest the circle over an item, buff, recipe, talent or Tech Tree entry to read its tooltip. This also works in storage and at crafting benches.
+- In the Field Guide, point at a small list such as **Set** and use **D-pad Up / Down** to scroll.
+
 ## 💬 Beta feedback
 
-Some menus may still need a mouse. If a button or prompt gives you trouble, please [report it here](https://github.com/VariantCreator/GamePad-Support/issues). Include your controller, the screen you were on, what you pressed and what happened.
+Some menus may still need a mouse. Please [send feedback](https://github.com/VariantCreator/GamePad-Support/issues) with your controller, the screen and what happened. If a tooltip is missing, name the item or control and mention whether the tooltip appears with a mouse.
 
 ## 📦 Install
 
@@ -49,6 +54,8 @@ Open **Settings → Control Scheme** to see current buttons for gameplay, shortc
 - **Saved bindings take priority.** Check **Interact**, **Alternate Interact**, **Drop Item** and both hotbar directions before playing. An older profile may still drop an item with D-pad Up, use Y / Triangle for Interact, and leave Alternate Interact unbound. Assign a free button if needed. Avoid resetting all controls.
 
 ## 🧭 Menus and items
+
+**Reading tooltips** — Move the circle with the **left stick** and pause over an item or recipe. No button press is needed. Move the circle away to dismiss the tooltip.
 
 **Xbox View** (two overlapping rectangles) or **PlayStation Share / Create** opens the last menu page. Use **LB / RB** or **L1 / R1** to cycle through Inventory, Crafting, Tech, Talents, Map and Accolades. Assign **Inventory** in Keybindings if you want a direct shortcut.
 
@@ -102,7 +109,7 @@ For a stick drag, point at the source stack first. Hold the stick click for the 
 
 Assign **Open Field Guide** in Controls to see the shortcut on creature and fish unlock notices. The shortcut stays hidden while unassigned.
 
-In the **Field Guide**, point at a category, recipe or linked ingredient with the **left stick**. Press and release **A / Cross** on the same entry. Use **LT / RT** or **L2 / R2** over the list you want to scroll. Some icons only show information when you hover.
+In the **Field Guide**, point at a category, recipe or linked ingredient with the **left stick**. Press and release **A / Cross** on the same entry. To scroll, point inside the list and use **D-pad Up / Down**, **LT / RT** or **L2 / R2**. For the small **Set** list on an item page, put the circle over the icons in that list.
 
 In **Accolades**, move down from the category row or point at a tile. Press **A / Cross** to keep its details open. **B / Circle** closes the details. Moving to another tile also dismisses them.
 
