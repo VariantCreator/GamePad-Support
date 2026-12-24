@@ -1,14 +1,14 @@
-# ICARUS Pad Support v1.0 Beta
+# GamePad Support v1.0 Beta
 
 Play ICARUS on Steam PC with Xbox or PlayStation button prompts. Set your own controller shortcuts, adjust stick sensitivity and switch back to keyboard and mouse when you need them.
 
-[Download v1.0 Beta with README](https://github.com/VariantCreator/IcarusPadSupport/releases/download/v1.0/IcarusPadSupport-1.0-Beta.zip) · [Download just the PAK](https://github.com/VariantCreator/IcarusPadSupport/releases/download/v1.0/IcarusPadSupport_P.pak)
+[Download v1.0 Beta with README](https://github.com/VariantCreator/GamePad-Support/releases/download/v1.0/GamePad-Support-1.0-Beta.zip) · [Download just the PAK](https://github.com/VariantCreator/GamePad-Support/releases/download/v1.0/IcarusPadSupport_P.pak)
 
 Choose one download. If you use the ZIP, extract it first. Both contain the same controller PAK for ICARUS 3.1.1.161784.
 
 ## 💬 Beta feedback
 
-Some menus may still need a mouse. If a button or prompt gives you trouble, please [report it here](https://github.com/VariantCreator/IcarusPadSupport/issues). Include your controller, the screen you were on, what you pressed and what happened.
+Some menus may still need a mouse. If a button or prompt gives you trouble, please [report it here](https://github.com/VariantCreator/GamePad-Support/issues). Include your controller, the screen you were on, what you pressed and what happened.
 
 ## 📦 Install
 
