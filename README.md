@@ -1,17 +1,19 @@
-# GamePad Support v1.0.1 Hotfix
+# GamePad Support v1.0.2
 
 Play ICARUS on Steam PC with Xbox or PlayStation button prompts. Set your own controller shortcuts, adjust stick sensitivity and switch back to keyboard and mouse when you need them.
 
-[Download v1.0.1 Hotfix with README](https://github.com/VariantCreator/GamePad-Support/releases/download/v1.0.1/GamePad-Support-1.0.1-Hotfix.zip) · [Download just the PAK](https://github.com/VariantCreator/GamePad-Support/releases/download/v1.0.1/IcarusPadSupport_P.pak)
+[Download v1.0.2 with README](https://github.com/VariantCreator/GamePad-Support/releases/download/v1.0.2/GamePad-Support-1.0.2.zip) · [Download just the PAK](https://github.com/VariantCreator/GamePad-Support/releases/download/v1.0.2/IcarusPadSupport_P.pak)
 
-Choose one download. If you use the ZIP, extract it first. Both contain the same controller PAK for ICARUS 3.1.1.161784.
+Choose one download. If you use the ZIP, extract it first. Both contain the same controller PAK for **ICARUS Week 264** (3.1.2.161811).
 
-## 🛠️ What's new
+## 🛠️ Week 264
+
+Already using the previous release? You can keep your PAK and saved controls. The download includes an updated setup guide.
 
 - Rest the circle over an item, buff, recipe, talent or Tech Tree entry to read its tooltip. This also works in storage and at crafting benches.
 - In the Field Guide, point at a small list such as **Set** and use **D-pad Up / Down** to scroll.
 
-## 💬 Beta feedback
+## 💬 Feedback
 
 Some menus may still need a mouse. Please [send feedback](https://github.com/VariantCreator/GamePad-Support/issues) with your controller, the screen and what happened. If a tooltip is missing, name the item or control and mention whether the tooltip appears with a mouse.
 
@@ -200,4 +202,4 @@ To sort aircraft cargo, point at the field beside **Sort**. Use **A / Cross** or
 
 Keep a **parachute** on your hotbar. Release **Jump** after leaving the aircraft, then press it again while falling. The default is **A / Cross**. If you changed Jump, use your new button. The aircraft mod still decides when you can exit and deploy.
 
-Thanks to everyone who sent feedback and screenshots during the beta.
+Thanks to everyone who sent feedback and screenshots, especially those who caught the scrolling and inventory issues.
