@@ -1,17 +1,26 @@
-# GamePad Support v1.0.2
+# GamePad Support v1.0.3
 
 Play ICARUS on Steam PC with Xbox or PlayStation button prompts. Set your own controller shortcuts, adjust stick sensitivity and switch back to keyboard and mouse when you need them.
 
-[Download v1.0.2 with README](https://github.com/VariantCreator/GamePad-Support/releases/download/v1.0.2/GamePad-Support-1.0.2.zip) · [Download just the PAK](https://github.com/VariantCreator/GamePad-Support/releases/download/v1.0.2/IcarusPadSupport_P.pak)
+[Download v1.0.3 with README](https://github.com/VariantCreator/GamePad-Support/releases/download/v1.0.3/GamePad-Support-1.0.3.zip) · [Download just the PAK](https://github.com/VariantCreator/GamePad-Support/releases/download/v1.0.3/IcarusPadSupport_P.pak)
 
-Choose one download. If you use the ZIP, extract it first. Both contain the same controller PAK for **ICARUS Week 264** (3.1.2.161811).
+Choose one download. If you use the ZIP, extract it first. Both contain the same controller PAK for **ICARUS Week 265** (3.1.3.161830).
 
-## 🛠️ Week 264
+## ⚠️ Before you update
 
-Already using the previous release? You can keep your PAK and saved controls. The download includes an updated setup guide.
+**Take a screenshot of your custom controller bindings before updating.** The first time you use Controller mode in v1.0.3, everyone’s controller buttons reset to the mod defaults. This clears custom button assignments and two-button combinations.
 
-- Rest the circle over an item, buff, recipe, talent or Tech Tree entry to read its tooltip. This also works in storage and at crafting benches.
-- In the Field Guide, point at a small list such as **Set** and use **D-pad Up / Down** to scroll.
+Older layouts could put hotbar cycling on the D-pad and leave the suit light unbound. After the reset, tap **LB / RB** or **L1 / R1** to cycle tools. Press **D-pad Left** for the suit light and **D-pad Right** for the large slot.
+
+This happens **once**. Set your shortcuts again in **Settings → Controls** and apply. They stay saved when you restart. Your keyboard and mouse bindings, sensitivity settings and Xbox or PlayStation icon choice stay the same.
+
+## 🛠️ New in v1.0.3
+
+- Hold **LB / L1** to open the wheel. Choose **LARGE** between **0** and **1** to equip the item to the right of your toolbelt.
+- Use **D-pad Up / Down** in **Load** to move past the visible saves. Follow the gold outline and press **A / Cross** to select.
+- Jump between your backpack and a bench or loot bag with **LT / L2** and **RT / R2**. Swap different items in the same inventory by moving a full stack onto an occupied slot.
+- Use the bumpers to change station tabs. In Tech and Talents, pan with the **right stick** and move between nodes with the **D-pad**.
+- Tune cursor precision, acceleration, deadzone and riding sensitivity in **Settings → Controls**.
 
 ## 💬 Feedback
 
@@ -21,10 +30,10 @@ Some menus may still need a mouse. Please [send feedback](https://github.com/Var
 
 1. Close ICARUS and any controller mapper before you start. Remove **-NoGamepad** from Steam launch options if you added it.
 2. Open **Steam → Library → ICARUS → Manage → Browse local files**. Open **Icarus → Content → Paks → mods**. Create **mods** if it is missing.
-3. Copy **IcarusPadSupport_P.pak** into **mods**. Keep only one copy active.
+3. Copy **IcarusPadSupport_P.pak** into **mods**. Replace the previous controller PAK. Keep only one copy active, including copies inside merged PAKs.
 4. Keep older controller builds and separate controller add-ons outside **mods**.
 
-Helicopter Mount, Dova Base Locks and Anticheat are optional. Install each original mod separately if you want it. Its controller support is included and takes effect on the next launch. You can keep the same controller file when adding or removing those mods.
+[Helicopter & Gyrocopter Mounts](https://www.nexusmods.com/icarus/mods/394), [Dova Base Locks](https://www.nexusmods.com/icarus/mods/325) and [AntiCheat](https://www.nexusmods.com/icarus/mods/420) are optional. Install each original mod separately if you want it. Its controller support is included and takes effect on the next launch. You can keep the same controller file when adding or removing those mods.
 
 Controller navigation looks for the installed lock and admin menus when they open. The flight controls and lock shortcut use shared game assets. Changes to those assets or to a mod's menus can affect compatibility.
 
@@ -45,19 +54,23 @@ Open **Settings → Control Scheme** to see current buttons for gameplay, shortc
 ## ⚙️ Change a control
 
 - In **Controls → Keybindings**, point at a binding or focus it. Press **A / Cross** to start. Press the new button, or move a stick for a movement axis.
-- For Inventory, Crafting, Tech, Map, Toggle Menus, hotbar slots, Hands, Hide UI, Hide Quest UI, Photo Mode and Bestiary shortcuts, hold **LB / L1** or **RB / R1** while pressing a second button. Tap and release a bumper to assign it on its own. To clear a combination, rebind the action with one button.
-- Hold the bumper first, press the other button, then release both. **LB + A** or **L1 + Cross** can select a hotbar slot while **A / Cross** alone still jumps. If a pair is taken, the row names the action. Release both buttons and try another pair. **RB / R1 + D-pad Up** is reserved for deconstruction.
-- If an older binding already replaced Jump, assign a different single button to the old shortcut first. Restore Jump, then set up the combination again.
+- Inventory, Crafting, Tech, Map, Toggle Menus, hotbar slots, Hands, Hide UI, Hide Quest UI, Photo Mode and Bestiary shortcuts support two-button combinations. Hold the first button, press the second and release both. To clear a combination, bind a single button instead.
+- With the defaults, start a pair with either bumper, **D-pad Up**, **D-pad Right** or **View / Share**. If the first button fires an action immediately, choose another or reassign that action first.
+- For example, **LB + A** or **L1 + Cross** can select a hotbar slot while **A / Cross** alone still jumps. If a pair is taken, the row names the action. Release both buttons and try another pair. **RB / R1 + D-pad Up** is reserved for deconstruction.
 - Press **Menu / Options** or **Esc** to stop listening. **Cancel** keeps a conflicting assignment. **OK** can remove it from the other action. Check both rows before leaving.
-- Find **Controller Sensitivity** in **Gameplay → General**, just below **Interact Timer Length**. The same slider appears below **Mouse Sensitivity Y** in **Controls → General**. Stick look runs from 0.25× to 6×. The menu cursor stops getting faster at 3× to keep small items easy to hit. Mouse sensitivity stays separate.
+- Find **Controller Sensitivity** in **Gameplay → General**, just below **Interact Timer Length**. The same slider appears below **Mouse Sensitivity Y** in **Controls → General**. Stick look runs from 0.25× to 6×. Mouse sensitivity stays separate.
 - On a controller slider, tap **A / Cross** to edit, adjust with **D-pad left / right** and confirm again to save. **B / Circle** cancels the edit. You can also hold **A / Cross**, move the left stick horizontally and release to save. A mouse drag still saves on release.
 - **Pad Aim Speed** scales controller look while you hold the current **Alt Fire** button. The range is 0.1× to 2×. Toggle aiming and aiming with the mouse are separate.
 - **Pad Look Deadzone** ignores small stick movements. **Pad Look Curve** ranges from linear at 0 to a softer center at 1. Set **Pad Invert Y** to 1 to reverse vertical look. These settings leave menu movement alone.
-- **Saved bindings take priority.** Check **Interact**, **Alternate Interact**, **Drop Item** and both hotbar directions before playing. An older profile may still drop an item with D-pad Up, use Y / Triangle for Interact, and leave Alternate Interact unbound. Assign a free button if needed. Avoid resetting all controls.
+- **Pad Mount Sensitivity** changes camera and steering response while riding. On supported aircraft it adjusts the view. Use **0.25×** for slower movement or increase it up to **6×**.
+- If the circle drifts, raise **Pad Cursor Deadzone**. Increase **Pad Cursor Acceleration** for gentler starts. Set **Pad Cursor Precision** to **1** for finer control near targets. You can still cross empty space quickly at full stick travel.
+- Check **Interact**, **Alternate Interact**, **Drop Item** and both hotbar directions before playing. Assign a free button to any **UNBOUND** action you need.
 
 ## 🧭 Menus and items
 
-**Reading tooltips** — Move the circle with the **left stick** and pause over an item or recipe. No button press is needed. Move the circle away to dismiss the tooltip.
+**Reading tooltips** — Move the circle with the **left stick** and pause over an item, buff, recipe, talent or Tech Tree entry. This includes storage and crafting benches. Move away to dismiss the tooltip.
+
+**Using the D-pad** — Follow the gold outline. Press **A / Cross** to select the highlighted control and **B / Circle** to go back. In a dialog, check the highlighted choice before confirming.
 
 **Xbox View** (two overlapping rectangles) or **PlayStation Share / Create** opens the last menu page. Use **LB / RB** or **L1 / R1** to cycle through Inventory, Crafting, Tech, Talents, Map and Accolades. Assign **Inventory** in Keybindings if you want a direct shortcut.
 
@@ -67,13 +80,13 @@ In Settings, use the bumpers to switch tabs. **D-pad left and right** also chang
 
 Use **D-pad up / down** to scroll a settings page. You can also hold **A / Cross** over the right edge of the list and move the left stick vertically. Point at a choice and press **A / Cross** to cycle through it. **B / Circle** uses Back when a dialog or editor isn’t active. During binding capture, use **Menu / Options** to cancel.
 
-Choose a save and select **Load**. In the Launch popup, check which button is highlighted. Focus starts on **Cancel** unless the pointer is over **Launch**. Use **D-pad left** to move to **Launch** or point with the **left stick**. Press and release **A / Cross** to confirm. Press **B / Circle** while holding confirm to cancel that press. Press Back again to leave the dialog.
+Open **Load** and move through the save list with **D-pad Up / Down**. The list scrolls as the selection reaches the edge. Select the prospect with **A / Cross**, then choose **Load**. In the Launch popup, check which button is highlighted. Focus starts on **Cancel** unless the pointer is over **Launch**. Use **D-pad left** to move to **Launch** or point with the **left stick**. Press and release **A / Cross** to confirm. Press **B / Circle** while holding confirm to cancel that press. Press Back again to leave the dialog.
 
 | Action | Xbox | PlayStation |
 |---|---|---|
 | Point and hover | Left stick | Left stick |
 | Confirm / back where supported | A / B | Cross / Circle |
-| Scroll a vertical list outside crafting | LT / RT | L2 / R2 |
+| Scroll a list without section shortcuts | LT / RT | L2 / R2 |
 | Scroll a horizontal list | D-pad left / right | D-pad left / right |
 | Drag a standard scrollbar | Hold A and move left stick | Hold Cross and move left stick |
 | Previous / next tab | LB / RB | L1 / R1 |
@@ -93,6 +106,10 @@ To drag a visible scrollbar, point at the bottom bar of a horizontal list or the
 
 From a focused **Inventory** or **Crafting** header, press **D-pad down** to enter the grid. Use all four directions to move by slot. Tap **A / Cross** to pick up a stack and tap again at its destination. Press **B / Circle** to cancel before switching panels.
 
+To swap different items in the same inventory, pick up a full stack and choose an occupied slot. Both items must fit their new slots.
+
+When looting, check whether **Take All** is highlighted before pressing **A / Cross**. To move one stack from a bench, container or loot bag, press **RT / R2** from your pack, highlight the stack and press **Y / Triangle**. Use **LT / L2** to return to your pack.
+
 To drop an item into the world from personal Inventory or Crafting, hold **A / Cross** on the stack, point at **Item Drop Area** with the left stick and release. You can also carry it with a tap and confirm over that area. Use **B / Circle** to cancel. This shortcut is disabled in orbit.
 
 Look for **Options / Split** in the shortcuts below the items. Inventory and personal crafting use two lines. Storage and stations use three.
@@ -111,13 +128,15 @@ For a stick drag, point at the source stack first. Hold the stick click for the 
 
 Assign **Open Field Guide** in Controls to see the shortcut on creature and fish unlock notices. The shortcut stays hidden while unassigned.
 
-In the **Field Guide**, point at a category, recipe or linked ingredient with the **left stick**. Press and release **A / Cross** on the same entry. To scroll, point inside the list and use **D-pad Up / Down**, **LT / RT** or **L2 / R2**. For the small **Set** list on an item page, put the circle over the icons in that list.
+In the **Field Guide**, use the **D-pad** to browse. Use **LT / RT** or **L2 / R2** to jump between sections. For the small **Set** list on an item page, put the circle over the icons and use **D-pad Up / Down**. Press and release **A / Cross** on a category, recipe or linked ingredient to open it.
+
+At a **Contact Device**, browse with the **D-pad** and scroll with the bumpers. Press **A / Cross** to select.
 
 In **Accolades**, move down from the category row or point at a tile. Press **A / Cross** to keep its details open. **B / Circle** closes the details. Moving to another tile also dismisses them.
 
 ## 🌳 Tech and Talents
 
-Use **LB / RB** or **L1 / R1** for the main pages. Use **LT / RT** or **L2 / R2** inside Tech and Talents to change tiers or trees. Move over the graph. Use **D-pad left / right** to pan Tech or **up / down** to pan the Player and Solo trees. You can also drag the bottom bar in Tech or the right bar in Talents. Point at a node with the **left stick**. Press and release **A / Cross** on the same node to spend a point. Moving away or pressing **B / Circle** while holding confirm cancels the press.
+Use **LB / RB** or **L1 / R1** for the main pages. Use **LT / RT** or **L2 / R2** inside Tech and Talents to change tiers or trees. Pan with the **right stick** and move between nodes with the **D-pad**. You can also drag the bottom bar in Tech or the right bar in Talents. Point at a node with the **left stick** or follow the gold outline. Press and release **A / Cross** on the same node to spend a point. Moving away or pressing **B / Circle** while holding confirm cancels the press.
 
 - **Player and Solo Talents** support **X / Square** to request a refund outside a prospect. The game checks eligibility and cost.
 - **Tech** points can be spent in a prospect. The character-screen tree is read-only. There is no controller refund for Tech.
@@ -126,7 +145,8 @@ Use **LB / RB** or **L1 / R1** for the main pages. Use **LT / RT** or **L2 / R2*
 
 ## 🛠️ Crafting and map
 
-- In personal crafting or at a bench, press **RT / R2** to move from your inventory to recipes to the craft controls. **LT / L2** goes the other way. The triggers wrap around and skip unavailable sections. A trigger you assigned to a main menu page keeps that binding even if the Sections hint shows both triggers. Keep page changes on the bumpers for both section shortcuts. Finish or cancel an item move before changing sections.
+- In personal crafting, press **RT / R2** to move from your inventory to recipes to the craft controls. **LT / L2** goes the other way. At a bench, the triggers also let you reach the device inventory. Available sections depend on the station. Keep page changes on the bumpers to leave both triggers free. Finish or cancel an item move before changing sections.
+- In Recipes, use **A / Cross** on a category, **Craftable**, **Sort** or **Search**. You may need a keyboard to type.
 - If **Craft** is unavailable, the section can still open on a quantity button or another enabled control. Use the **D-pad** within a section. In the craft controls, move through Craft, the quantity buttons, the queue and its available actions. Press **A / Cross** to activate the focused button.
 - Use the **D-pad** to highlight a recipe. Press and release **A / Cross** to craft it when the ingredients, queue and station allow it. At some stations, first focus a recipe with the stick. Press **B / Circle** to cancel a held confirmation.
 - For a preview before crafting, use the **left stick** to point at a recipe. Press and release **A / Cross** over the same tile. Move to the quantity arrows or **Craft** and confirm again. Automatic machines choose their own recipe.
@@ -148,11 +168,11 @@ Use **LB / RB** or **L1 / R1** for the main pages. Use **LT / RT** or **L2 / R2*
 | Map / camera | D-pad up / down | D-pad up / down |
 | Open menus / pause | View / Menu | Share or Create / Options |
 
-Tap a hotbar button to cycle through **1–9 and 0**. The backpack slot **G** and **Hands** keep their own controls.
+Tap a hotbar button to cycle through **1–9 and 0**. Use **D-pad Right** to reach the large backpack slot **G** directly. **Hands** keeps its own assignment.
 
-The **hotbar wheel** and the HUD use the same numbers, **1–9** and **0**. Close the inventory and hold **LB / L1**. Point the **left stick** at a slot and release the bumper. Center the stick before releasing to cancel.
+The **hotbar wheel** includes all ten numbered slots and the **LARGE** slot at the upper left between **0** and **1**. Close the inventory and hold **LB / L1**. Point the **left stick** at a slot and release the bumper. Center the stick before releasing to cancel.
 
-A fresh profile uses **Y / Triangle** for Alternate Interact. Hold that button when the object offers pickup. If the hint reads **UNBOUND**, check for another action using the same button before assigning it.
+The default layout uses **Y / Triangle** for Alternate Interact. Hold that button when the object offers pickup. If the hint reads **UNBOUND**, check for another action using the same button before assigning it.
 
 ## 🐾 Mount inventory and skills
 
@@ -173,12 +193,18 @@ Open the icon list on a beacon, sign or painting and use **D-pad left / right** 
 - **Change shape or size** by holding **Reload** (B / Circle) for a quarter second while placing a piece. Point the **left stick** at the variant, then release Reload. For half or quarter floors, equip **Wood Halfpieces** or **Stone Halfpieces**. The available sizes depend on the piece.
 - **Rotate** by tapping Reload to switch rotation mode. Use **Fire** (RT / R2) to place.
 - **Deconstruct** by aiming at a fully repaired piece in reach. You can leave your hammer and building pieces in your pack. Hold **RB / R1**, then hold **D-pad Up** with it for half a second. Release either button early to cancel. The wheel stays closed. Tap **RB / R1** by itself for the next slot.
-- A single button assigned to **Destroy Building Piece** takes priority. Press it once. The default combination needs **Next slot** on **RB / R1** and the original **Map** button on **D-pad Up**. Adding a separate Map combination keeps that shortcut available. If either shortcut has changed, check the **Deconstruct** hint before using it. **Y / Triangle** still handles Alternate Interact on a fresh controller profile.
+- A single button assigned to **Destroy Building Piece** takes priority. Press it once. The default combination needs **Next slot** on **RB / R1** and the original **Map** button on **D-pad Up**. Adding a separate Map combination keeps that shortcut available. If either shortcut has changed, check the **Deconstruct** hint before using it. **Y / Triangle** still handles Alternate Interact with the default layout.
 - **Upgrade a wall** by bringing the crafted replacement wall in your inventory. Equip the hammer and repair the existing wall with **Fire**. Hold **Reload**, point the left stick at the material and release. Aim at the repaired wall and press **Alt Fire** (LT / L2). A successful replacement uses the new wall.
 
-## 🛰️ Workshop and spectating
+## 🛰️ Loadout, Workshop and Bio-Lab
 
-In the Workshop, use the right stick to pan horizontally or press left or right on the D-pad with the tree focused. Select a node with **A / Cross** and check the game's confirmation before spending. While spectating, use **Fire** and **Alt Fire** to switch players.
+Use **LB / RB** or **L1 / R1** to change between **Home**, **Loadout**, **Workshop** and **Bio-Lab**.
+
+- **Loadout** — Use the triggers to move between panels. Browse with the D-pad and check the highlighted item or drop before selecting it.
+- **Workshop** — Pan with the right stick and select a node with **A / Cross**. When buying, selling or exchanging currency, check the amount and the highlighted choice before confirming.
+- **Bio-Lab** — Press **LT / L2** to reach your weapons or **RT / R2** for the shop or upgrade slots. Highlight the weapon or recipe and press **A / Cross** to inspect it.
+
+While spectating, use **Fire** and **Alt Fire** to switch players.
 
 Some actions start unassigned. Bind them in Controls. Some fixed instructions and custom panels still need a keyboard or mouse.
 
@@ -188,18 +214,33 @@ With Dova Base Locks installed, look at a lockable object and hold **LB + RB** o
 
 In **Dova Locks** and **Ward**, use the **D-pad** to move down the page and left or right across a row. To drag a scrollbar, point at the track, hold **A / Cross** and move the **left stick**. Press **B / Circle** before releasing to cancel the scroll.
 
-With Anticheat installed, find **Admin Menu & Anti Cheat** in **Settings → Controls**. Existing shortcuts take priority. On a new profile, assign a controller button. To use F8, switch to Keyboard and assign **F8** if it is free. Some messages from the original mod still mention F8. Use the key you assigned. Your existing permissions still apply. You may need a keyboard for PINs and other text.
+With AntiCheat installed, find **Admin Menu & Anti Cheat** in **Settings → Controls**. If the row shows **UNBOUND**, assign a free controller button. To use F8, switch to Keyboard and assign **F8** if it is free. Some messages from the original mod still mention F8. Use the key you assigned. Your existing permissions still apply. You may need a keyboard for PINs and other text.
 
-If you plan to remove Anticheat and want to reuse one of its shortcuts, change the assignment first. A saved binding can still appear as a conflict after that menu disappears. Cancel a conflict if you want to keep the old shortcut.
+If you plan to remove AntiCheat and want to reuse one of its shortcuts, change the assignment first. A saved binding can still appear as a conflict after that menu disappears. Cancel a conflict if you want to keep the old shortcut.
 
 ## 🚁 Optional aircraft
 
-With Helicopter Mount installed, use the left stick to fly and the right stick to look. **RT / R2** climbs and **LT / L2** descends. Click the left stick for boost. **RB / R1** controls lights and **D-pad down** changes camera. Click the right stick for helicopter hover.
+Aircraft controls match **Helicopter Mount 0.5.2 (Corners)**. Steer with the **left stick** and look with the **right stick**. Hold **LB / L1** while moving the right stick for Free Look.
 
-These actions follow Fire, AltFire, Sprint, NextMenu and SwapCamera where supported. Hover and stick axes are fixed. Keep flight actions assigned. Clearing some bindings can leave a default button active.
+| Default | Xbox | PlayStation |
+|---|---|---|
+| Climb / descend | RT / LT | R2 / L2 |
+| Boost | LS click | L3 |
+| Headlights | RB | R1 |
+| Hover (helicopter only) | RS click | R3 |
+| Show or hide flight hints | D-pad Right | D-pad Right |
+| Change camera | D-pad Down | D-pad Down |
+
+Check the aircraft actions in **Settings → Controls**. An assigned flight button takes priority. Otherwise climb, descend, boost and headlights follow **Fire**, **Alt Fire**, **Sprint** and **Next Menu** respectively. Clearing a flight binding can leave its shared or default button active.
 
 To sort aircraft cargo, point at the field beside **Sort**. Use **A / Cross** or **D-pad left / right** to choose **Type**, **Weight**, **Stack** or **Name**. Select **Sort** to apply it.
 
 Keep a **parachute** on your hotbar. Release **Jump** after leaving the aircraft, then press it again while falling. The default is **A / Cross**. If you changed Jump, use your new button. The aircraft mod still decides when you can exit and deploy.
 
+## 🤝 Shout-outs
+
 Thanks to everyone who sent feedback and screenshots, especially those who caught the scrolling and inventory issues.
+
+Also by me · [Proximity Voice Chat](https://www.nexusmods.com/icarus/mods/447)
+
+*Unofficial community mod. ICARUS was developed by [RocketWerkz](https://store.steampowered.com/developer/rocketwerkz).*
