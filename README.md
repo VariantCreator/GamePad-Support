@@ -6,7 +6,13 @@ Play ICARUS on Steam PC with Xbox or PlayStation button prompts. Set your own co
 
 Choose one download. If you use the ZIP, extract it first. Both contain the same controller PAK for **ICARUS Week 265** (3.1.3.161830).
 
-## ⚠️ Before you update
+## 🔧 Controls and deconstruction hotfix
+
+**Already using v1.0.3?** Replace the old PAK even if the name matches. This update keeps your bindings and fixes a crash when scrolling through keybindings with the D-pad.
+
+You can now assign one button or a pair to **Destroy Building Piece**. The controls on the right of the screen show larger button icons. If you used **D-pad Up** alone as a workaround, select **Destroy Building Piece**, hold **RB / R1**, press **D-pad Up**, release both and apply. You can then put **Map** back on **D-pad Up** if needed.
+
+## ⚠️ Upgrading from an earlier version
 
 **Take a screenshot of your custom controller bindings before updating.** The first time you use Controller mode in v1.0.3, everyone’s controller buttons reset to the mod defaults. This clears custom button assignments and two-button combinations.
 
@@ -54,7 +60,7 @@ Open **Settings → Control Scheme** to see current buttons for gameplay, shortc
 ## ⚙️ Change a control
 
 - In **Controls → Keybindings**, point at a binding or focus it. Press **A / Cross** to start. Press the new button, or move a stick for a movement axis.
-- Inventory, Crafting, Tech, Map, Toggle Menus, hotbar slots, Hands, Hide UI, Hide Quest UI, Photo Mode and Bestiary shortcuts support two-button combinations. Hold the first button, press the second and release both. To clear a combination, bind a single button instead.
+- Inventory, Crafting, Tech, Map, Destroy Building Piece, Toggle Menus, hotbar slots, Hands, Hide UI, Hide Quest UI, Photo Mode and Bestiary shortcuts support two-button combinations. Hold the first button, press the second and release both. To clear a combination, bind a single button instead.
 - With the defaults, start a pair with either bumper, **D-pad Up**, **D-pad Right** or **View / Share**. If the first button fires an action immediately, choose another or reassign that action first.
 - For example, **LB + A** or **L1 + Cross** can select a hotbar slot while **A / Cross** alone still jumps. If a pair is taken, the row names the action. Release both buttons and try another pair. **RB / R1 + D-pad Up** is reserved for deconstruction.
 - Press **Menu / Options** or **Esc** to stop listening. **Cancel** keeps a conflicting assignment. **OK** can remove it from the other action. Check both rows before leaving.
@@ -193,7 +199,7 @@ Open the icon list on a beacon, sign or painting and use **D-pad left / right** 
 - **Change shape or size** by holding **Reload** (B / Circle) for a quarter second while placing a piece. Point the **left stick** at the variant, then release Reload. For half or quarter floors, equip **Wood Halfpieces** or **Stone Halfpieces**. The available sizes depend on the piece.
 - **Rotate** by tapping Reload to switch rotation mode. Use **Fire** (RT / R2) to place.
 - **Deconstruct** by aiming at a fully repaired piece in reach. You can leave your hammer and building pieces in your pack. Hold **RB / R1**, then hold **D-pad Up** with it for half a second. Release either button early to cancel. The wheel stays closed. Tap **RB / R1** by itself for the next slot.
-- A single button assigned to **Destroy Building Piece** takes priority. Press it once. The default combination needs **Next slot** on **RB / R1** and the original **Map** button on **D-pad Up**. Adding a separate Map combination keeps that shortcut available. If either shortcut has changed, check the **Deconstruct** hint before using it. **Y / Triangle** still handles Alternate Interact with the default layout.
+- The default combination works even if **Map** is unbound. If you assigned a single button to **Destroy Building Piece**, press that button instead. Check the **Deconstruct** prompt for your current shortcut.
 - **Upgrade a wall** by bringing the crafted replacement wall in your inventory. Equip the hammer and repair the existing wall with **Fire**. Hold **Reload**, point the left stick at the material and release. Aim at the repaired wall and press **Alt Fire** (LT / L2). A successful replacement uses the new wall.
 
 ## 🛰️ Loadout, Workshop and Bio-Lab
